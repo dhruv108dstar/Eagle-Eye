@@ -221,7 +221,7 @@ class SecurityReportGenerator:
         report_content = []
 
         
-        title = Paragraph("URL Security Analysis Report", styles['Title'])
+        title = Paragraph("EagleEye Security Analysis Report", styles['Title'])
         report_content.append(title)
         report_content.append(Spacer(1, 12))
 

@@ -1,32 +1,32 @@
-# 🔒 **Bharat Suraksha Netra - The RakShak**
+# 🦅 **EagleEye**
 
 ## 🚀 Overview
-**Bharat Suraksha Netra** is an advanced **cybersecurity platform** designed to assist **Indian Public Sector Banks (PSBs)** in detecting and mitigating **malicious/phishing domains**. This system leverages **machine learning, deep learning, and advanced feature extraction techniques** to enhance security and expedite threat analysis.
+**EagleEye** is an advanced **cybersecurity platform** designed to assist **Indian Public Sector Banks (PSBs)** in detecting and mitigating **malicious/phishing domains**. This system leverages **machine learning, deep learning, and advanced feature extraction techniques** to enhance security and expedite threat analysis.
 
 ---
 
 ## 📌 Features
-✅ **Advanced URL Analysis**: Validates and analyzes suspicious URLs using multiple cybersecurity models.  
+✅ **EagleEye Vision**: Validates and analyzes suspicious URLs using multiple cybersecurity models.  
 ✅ **Machine Learning & Deep Learning Integration**: Utilizes **Random Forest, Gradient Boosting, XGBoost, LightGBM, and Neural Networks**.  
 ✅ **Real-time Security Insights**: Provides risk levels based on predictive analytics.  
-✅ **Automated PDF Security Reports**: Generates professional security reports for banks and agencies.  
+✅ **Automated EagleEye Reports**: Generates professional security reports for banks and agencies.  
 ✅ **Flask API Backend**: A secure API-based infrastructure for URL threat intelligence.  
-✅ **Streamlit Frontend Dashboard**: Interactive web interface for real-time security visualization.  
+✅ **EagleEye Dashboard**: Interactive web interface for real-time security visualization.  
 
 ---
 
 ## 📂 Project Structure
 
 ```
-📦 Bharat-Suraksha-Netra
-├── � backend/                             # Flask Backend for API & Report Generation
-│   ├── �📜 advanced-security-report-backend.py
+📦 EagleEye
+├── 📂 backend/                             # Flask Backend for API & Report Generation
+│   ├── 📜 eagle-eye-backend.py
 │   ├── 📂 models/                          # Pretrained models storage
 │   └── 📂 reports/                         # Auto-generated security reports
 ├── 📂 frontend/                            # Streamlit-based Web Dashboard
-│   └── 📜 advanced-cybersecurity-frontend.py
+│   └── 📜 eagle-eye-frontend.py
 ├── 📂 Model Training/                      # ML Model Training & Feature Extraction
-│   ├── 📜 advanced-model-training.py
+│   ├── 📜 eagle-eye-training.py
 │   └── 📂 models/                          # Trained models output
 ├── 📂 data/                                # Data for training/analysis
 └── 📜 requirements.txt                     # Python dependencies
@@ -71,7 +71,7 @@ Open a terminal, activate your virtual environment, and run the backend server:
 
 ```bash
 cd backend
-python advanced-security-report-backend.py
+python eagle-eye-backend.py
 ```
 *The backend server will start at `http://localhost:5000`.*
 
@@ -80,7 +80,7 @@ Open a **new** terminal window, activate your virtual environment, and run the f
 
 ```bash
 cd frontend
-streamlit run advanced-cybersecurity-frontend.py
+streamlit run eagle-eye-frontend.py
 ```
 *The web dashboard should automatically open in your browser.*
 

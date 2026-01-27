@@ -7,8 +7,8 @@ import re
 from datetime import datetime
 
 st.set_page_config(
-    page_title="Cybersecurity URL Guardian",
-    page_icon="🔒",
+    page_title="EagleEye - Cyber Guardian",
+    page_icon="🦅",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -125,10 +125,10 @@ class CybersecurityDashboard:
         return fig
 
 def main():
-    st.title("🔒 Cybersecurity URL Guardian")
+    st.title("🦅 EagleEye")
     st.markdown("""
     ### Advanced URL Security Analysis Platform  
-    Protect your digital assets by analyzing potential security threats in URLs.
+    **EagleEye** protects your digital assets by analyzing potential security threats in URLs with high-precision AI.
     """)
 
     # Initialize Session State
@@ -253,7 +253,7 @@ def main():
 
     st.sidebar.markdown("---")
     st.sidebar.info("""
-    🛡️ Cybersecurity URL Guardian  
+    🦅 **EagleEye**  
     - Powered by Advanced Machine Learning  
     - Multi-model Threat Detection  
     - Real-time URL Analysis  
